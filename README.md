@@ -1,6 +1,6 @@
 # App de Ausencias y Guardias
 
-Proyecto de grupo de 1º de DAM (módulo de Programación).
+Proyecto de grupo de 1º de DAM (módulo de Proyecto Intermodular).
 
 ## Descripción
 
@@ -42,14 +42,13 @@ Ahora mismo, si un profesor va a faltar tiene que llamar al centro para avisar, 
 ```
 app-ausencias-guardias/
 ├── README.md
-├── docs/
-│   ├── 01-requisitos.md
-│   ├── 02-casos-de-uso.md
-│   ├── 03-modelo-datos.md
-│   ├── 04-interfaz.md
-│   ├── 05-planificacion.md
-│   └── img/          (diagramas y bocetos)
-└── src/              (código fuente)
+└── docs/
+    ├── 01-requisitos.md
+    ├── 02-casos-de-uso.md
+    ├── 03-modelo-datos.md
+    ├── 04-interfaz.md
+    ├── 05-planificacion.md
+    └── img/          (diagramas y bocetos)
 ```
 
 ## Estado
